@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_transforms.dir/test_transforms.cpp.o -o test_transforms  libtransforms.a lib/libgtest_main.a lib/libgtest.a 

@@ -1,0 +1,104 @@
+Performing C++ SOURCE FILE Test COMPILER_SUPPORT_Wshorten64to32 failed with the following output:
+Change Dir: /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_f2dc0/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_f2dc0.dir/build.make CMakeFiles/cmTC_f2dc0.dir/build
+gmake[1]: Entering directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_f2dc0.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_SUPPORT_Wshorten64to32  -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Werror   -Wshorten-64-to-32 -o CMakeFiles/cmTC_f2dc0.dir/src.cxx.o -c /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+gmake[1]: *** [CMakeFiles/cmTC_f2dc0.dir/build.make:78: CMakeFiles/cmTC_f2dc0.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_f2dc0/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test COMPILER_SUPPORT_Wcpp11extensions failed with the following output:
+Change Dir: /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_7f662/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7f662.dir/build.make CMakeFiles/cmTC_7f662.dir/build
+gmake[1]: Entering directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_7f662.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_SUPPORT_Wcpp11extensions  -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Werror   -Wc++11-extensions -o CMakeFiles/cmTC_7f662.dir/src.cxx.o -c /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-Wc++11-extensions'; did you mean '-fms-extensions'?
+gmake[1]: *** [CMakeFiles/cmTC_7f662.dir/build.make:78: CMakeFiles/cmTC_7f662.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_7f662/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test COMPILER_SUPPORT_wd981 failed with the following output:
+Change Dir: /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_96310/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_96310.dir/build.make CMakeFiles/cmTC_96310.dir/build
+gmake[1]: Entering directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_96310.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_SUPPORT_wd981  -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Wdouble-promotion -Wshadow -Wno-psabi -Wno-variadic-macros -Wno-long-long -fno-check-new -fno-common -fstrict-aliasing -Werror   -wd981 -o CMakeFiles/cmTC_96310.dir/src.cxx.o -c /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-wd981'
+gmake[1]: *** [CMakeFiles/cmTC_96310.dir/build.make:78: CMakeFiles/cmTC_96310.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_96310/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test COMPILER_SUPPORT_wd2304 failed with the following output:
+Change Dir: /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_7e829/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7e829.dir/build.make CMakeFiles/cmTC_7e829.dir/build
+gmake[1]: Entering directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_7e829.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_SUPPORT_wd2304  -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Wdouble-promotion -Wshadow -Wno-psabi -Wno-variadic-macros -Wno-long-long -fno-check-new -fno-common -fstrict-aliasing -Werror   -wd2304 -o CMakeFiles/cmTC_7e829.dir/src.cxx.o -c /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-wd2304'
+gmake[1]: *** [CMakeFiles/cmTC_7e829.dir/build.make:78: CMakeFiles/cmTC_7e829.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_7e829/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test COMPILER_SUPPORT_STRICTANSI failed with the following output:
+Change Dir: /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_10b77/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_10b77.dir/build.make CMakeFiles/cmTC_10b77.dir/build
+gmake[1]: Entering directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_10b77.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_SUPPORT_STRICTANSI  -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Wdouble-promotion -Wshadow -Wno-psabi -Wno-variadic-macros -Wno-long-long -fno-check-new -fno-common -fstrict-aliasing -Werror   -strict-ansi -o CMakeFiles/cmTC_10b77.dir/src.cxx.o -c /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-strict-ansi'; did you mean '-fstrict-enums'?
+gmake[1]: *** [CMakeFiles/cmTC_10b77.dir/build.make:78: CMakeFiles/cmTC_10b77.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_10b77/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test COMPILER_SUPPORT_Qunusedarguments failed with the following output:
+Change Dir: /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_8225a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_8225a.dir/build.make CMakeFiles/cmTC_8225a.dir/build
+gmake[1]: Entering directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_8225a.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_SUPPORT_Qunusedarguments  -std=c++03 -pedantic -Wall -Wextra -Wundef -Wcast-align -Wchar-subscripts -Wnon-virtual-dtor -Wunused-local-typedefs -Wpointer-arith -Wwrite-strings -Wformat-security -Wlogical-op -Wenum-conversion -Wdouble-promotion -Wshadow -Wno-psabi -Wno-variadic-macros -Wno-long-long -fno-check-new -fno-common -fstrict-aliasing -Werror   -Qunused-arguments -o CMakeFiles/cmTC_8225a.dir/src.cxx.o -c /home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-Qunused-arguments'
+gmake[1]: *** [CMakeFiles/cmTC_8225a.dir/build.make:78: CMakeFiles/cmTC_8225a.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/rob320/Documents/Lab5/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_8225a/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
+Looking for a Fortran compiler failed with the following output:
+-- The Fortran compiler identification is unknown
+CMake Error at CMakeLists.txt:2 (project):
+  No CMAKE_Fortran_COMPILER could be found.
+
+  Tell CMake where to find the compiler by setting either the environment
+  variable "FC" or the CMake cache entry CMAKE_Fortran_COMPILER to the full
+  path to the compiler, or to the compiler name if it is in the PATH.
+
+
+-- Configuring incomplete, errors occurred!
+See also "/home/rob320/Documents/Lab5/build/_deps/eigen-build/test/CMakeFiles/CheckFortran/CMakeFiles/CMakeOutput.log".
+See also "/home/rob320/Documents/Lab5/build/_deps/eigen-build/test/CMakeFiles/CheckFortran/CMakeFiles/CMakeError.log".
+
